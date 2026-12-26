@@ -1,0 +1,6 @@
+import { BrandMark } from "./Brand";
+import Link from "next/link";
+
+export function Footer() {
+  return <footer className="border-t border-line py-8"><div className="section-shell"><div className="flex flex-col justify-between gap-6 sm:flex-row sm:items-center"><Link href="/#top" className="flex items-center gap-2.5"><BrandMark className="size-8" /><span className="font-display font-extrabold tracking-tight">CUSTOM LAB<span className="text-lime">.</span></span></Link><nav className="flex flex-wrap gap-x-5 gap-y-2 text-[11px] text-muted" aria-label="Навигация в подвале"><Link href="/studio" className="hover:text-foreground">Конструктор</Link><Link href="/how-it-works" className="hover:text-foreground">Как это работает</Link><Link href="/#wholesale" className="hover:text-foreground">Опт</Link><Link href="/#contacts" className="hover:text-foreground">Контакты</Link></nav><p className="text-[10px] text-muted">© {new Date().getFullYear()} · Бузулук, Оренбургская область</p></div><div className="mt-6 flex flex-col justify-between gap-2 border-t border-line pt-5 text-[9px] leading-4 text-muted sm:flex-row"><p>3D-мокапы: Custom Lab · производство: Pexels. Пользовательские принты принадлежат их авторам.</p><p>Локальное производство · Розница и B2B</p></div></div></footer>;
+}
